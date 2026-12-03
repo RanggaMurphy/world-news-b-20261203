@@ -290,7 +290,7 @@ def data_chip(draw, x, y, text, size=13):
     return w
 
 
-def draw_scene(draw, box, kind, badge):
+def _draw_scene_body(draw, box, kind, badge):
     x0, y0, x1, y1 = box
     w = x1 - x0
     h = y1 - y0
@@ -396,21 +396,26 @@ def draw_scene(draw, box, kind, badge):
         draw.rectangle([x0 + 12, base + 2, x0 + 62, base + 8], fill=(120, 80, 40))
     elif kind == "scales":
         scene_bg(draw, box, (225, 225, 215), (190, 180, 150))
-        # pillar
-        draw.rectangle([cx - 3, y0 + 22, cx + 3, y1 - 18], fill=(120, 100, 60))
-        draw.rectangle([cx - 26, y0 + 18, cx + 26, y0 + 24], fill=(120, 100, 60))
-        draw.rectangle([cx - 30, y1 - 18, cx + 30, y1 - 12], fill=(120, 100, 60))
-        # pans
+        # pillar, bar and base scale with the box height so the scene
+        # stays valid (and inside the box) at small grid heights
+        bar_y = y0 + int(h * 0.30)
+        base_y = y1 - int(h * 0.30)
+        draw.rectangle([cx - 3, bar_y + 4, cx + 3, base_y],
+                       fill=(120, 100, 60))
+        draw.rectangle([cx - 26, bar_y, cx + 26, bar_y + 6],
+                       fill=(120, 100, 60))
+        draw.rectangle([cx - 30, base_y, cx + 30, base_y + 6],
+                       fill=(120, 100, 60))
+        # pans hang from the bar ends
+        pan_y = bar_y + int(h * 0.35)
         for s in [-1, 1]:
             px = cx + s * 26
-            draw.line([cx - 24 if s < 0 else cx + 24, y0 + 21, px, y0 + 34],
-                      fill=INK, width=1)
-            draw.line([cx - 24 if s < 0 else cx + 24, y0 + 21, px - 10, y0 + 34],
-                      fill=INK, width=1)
-            draw.line([cx - 24 if s < 0 else cx + 24, y0 + 21, px + 10, y0 + 34],
-                      fill=INK, width=1)
-            draw.arc([px - 12, y0 + 32, px + 12, y0 + 50], start=0, end=180,
-                     fill=GOLD, width=3)
+            bx = cx - 24 if s < 0 else cx + 24
+            draw.line([bx, bar_y + 3, px, pan_y], fill=INK, width=1)
+            draw.line([bx, bar_y + 3, px - 10, pan_y], fill=INK, width=1)
+            draw.line([bx, bar_y + 3, px + 10, pan_y], fill=INK, width=1)
+            draw.arc([px - 12, pan_y - 2, px + 12, pan_y + 12], start=0,
+                     end=180, fill=GOLD, width=3)
     elif kind == "handshake":
         scene_bg(draw, box, (220, 230, 220), (200, 190, 160))
         # two arms
@@ -445,9 +450,12 @@ def draw_scene(draw, box, kind, badge):
         draw.ellipse([x0 + 30, y0 + 18, x0 + 48, y0 + 36], fill=GOLD)
         draw.line([x0 + 24, y0 + 46, x0 + 54, y0 + 46], fill=WHITE, width=2)
         draw.line([x0 + 24, y0 + 54, x0 + 54, y0 + 54], fill=WHITE, width=2)
-        # stamp
+        # stamp (circle centred on the passport's right side; the text is
+        # centred inside it so it cannot run past the scene edge)
         draw.ellipse([x1 - 52, y0 + 16, x1 - 8, y0 + 52], outline=RED, width=3)
-        draw.text((x1 - 46, y0 + 28), "PAUSED", font=font(SANS_B, 10), fill=RED)
+        _pf = font(SANS_B, 10)
+        _pw = text_w(draw, "PAUSED", _pf)
+        draw.text((x1 - 30 - _pw / 2, y0 + 29), "PAUSED", font=_pf, fill=RED)
     elif kind == "parliament":
         scene_bg(draw, box, (215, 225, 240), (190, 185, 160))
         # building
@@ -522,6 +530,23 @@ def draw_scene(draw, box, kind, badge):
         data_chip(draw, x0 + 6, y0 + 6, badge, size=12 if w > 200 else 10)
 
 
+def draw_scene(img, box, kind, badge):
+    """Draw a scene clipped to its box.
+
+    The scene art is rendered onto a layer exactly the size of the box
+    and pasted in, so no artwork can escape the box and collide with
+    neighbouring text. The old direct draw let Kremlin domes, ship hulls,
+    hospital windows and the PAUSED stamp spill over headlines and the
+    numbers strip.
+    """
+    x0, y0, x1, y1 = box
+    w, h = x1 - x0, y1 - y0
+    layer = Image.new("RGB", (w, h))
+    ld = ImageDraw.Draw(layer)
+    _draw_scene_body(ld, (0, 0, w, h), kind, badge)
+    img.paste(layer, (x0, y0))
+
+
 # ---------------------------------------------------------------------------
 # Page sections. Every section returns the y coordinate below it.
 # ---------------------------------------------------------------------------
@@ -537,33 +562,33 @@ def section_masthead(draw, data):
 
 
 def section_date(draw, data):
-    y = 40
-    fnt = font(SERIF, 42)
+    y = 38
+    fnt = font(SERIF, 38)
     draw.text((MARGIN, y), "Thursday 3 December 2026", font=fnt, fill=INK)
-    f2 = font(SANS_B, 13)
-    note = "EVERY STORY HAPPENED OR WAS FIRST REPORTED ON 3 DEC 2026 (UTC)"
-    draw.text((W - MARGIN - text_w(draw, note, f2), y + 14), note, font=f2,
+    f2 = font(SANS_B, 12)
+    note = "ALL STORIES FROM 3 DEC 2026 (UTC)"
+    draw.text((W - MARGIN - text_w(draw, note, f2), y + 12), note, font=f2,
               fill=MUTED)
-    draw.line([MARGIN, 86, W - MARGIN, 86], fill=INK, width=2)
-    return 90
+    draw.line([MARGIN, 78, W - MARGIN, 78], fill=INK, width=2)
+    return 82
 
 
 def section_regions(draw, data):
-    y = 94
+    y = 86
     fnt = font(SANS_B, 12)
     x = MARGIN
     for reg in data["regions"]:
         label = "%s %d" % (reg["name"], reg["count"])
         tw = text_w(draw, label, fnt)
         col = REGION_COLORS.get(reg["name"], MUTED)
-        draw.rounded_rectangle([x, y, x + tw + 16, y + 22], radius=4, fill=col)
-        draw.text((x + 8, y + 4), label, font=fnt, fill=WHITE)
+        draw.rounded_rectangle([x, y, x + tw + 16, y + 20], radius=4, fill=col)
+        draw.text((x + 8, y + 3), label, font=fnt, fill=WHITE)
         x += tw + 16 + 8
-    return y + 24
+    return y + 22
 
 
 def section_markets(draw, data):
-    y = 122
+    y = 112
     fnt = font(SANS_B, 11)
     lab = "MARKETS"
     draw.text((MARGIN, y + 2), lab, font=font(SANS_B, 13), fill=INK)
@@ -576,7 +601,7 @@ def section_markets(draw, data):
     f_v = font(SANS_B, 12)
     cell = CW / 4
     for row in range(2):
-        ry = y + 18 + row * 16
+        ry = y + 18 + row * 14
         for c in range(4):
             m = items[row * 4 + c]
             cx0 = MARGIN + c * cell
@@ -588,13 +613,13 @@ def section_markets(draw, data):
             draw.text((tx, ry), m["value"], font=f_v, fill=INK)
             tx += text_w(draw, m["value"] + " ", f_v)
             draw.text((tx, ry), arrow + m["change"], font=f_v, fill=col)
-    draw.line([MARGIN, y + 48, W - MARGIN, y + 48], fill=PAPER_EDGE, width=1)
-    return y + 52
+    draw.line([MARGIN, y + 46, W - MARGIN, y + 46], fill=PAPER_EDGE, width=1)
+    return y + 48
 
 
 def section_utc(draw, data):
-    y = 176
-    fnt = font(SANS_B, 12)
+    y = 164
+    fnt = font(SANS_B, 10)
     lab = "THE DAY IN UTC"
     draw.text((MARGIN, y), lab, font=font(SANS_B, 13), fill=INK)
     x = MARGIN + text_w(draw, lab, font(SANS_B, 13)) + 14
@@ -609,8 +634,8 @@ def section_utc(draw, data):
         tw = text_w(draw, s["text"], fnt)
         # text sits under the time chip, wrapped to the cell width
         draw_wrapped(draw, s["text"], fnt, cx0, y + 20, cell - 8, MUTED,
-                     leading=12, max_lines=2)
-    return y + 48
+                     leading=10, max_lines=2)
+    return y + 42
 
 
 def scene_kind_for(story):
@@ -663,76 +688,85 @@ def scene_badge_for(story):
     return story["certainty"]
 
 
-def section_features(draw, data):
-    y = 228
+def section_features(img, draw, data):
+    y = 210
     feats = [s for s in data["stories"] if s["tier"] == 1]
     col_w = (CW - 20) // 3
     top = y
+    end = top
     for i, s in enumerate(feats):
         x0 = MARGIN + i * (col_w + 10)
         x1 = x0 + col_w
-        # scene
-        draw_scene(draw, (x0, top, x1, top + 64), scene_kind_for(s),
+        # scene (clipped to its box by draw_scene)
+        draw_scene(img, (x0, top, x1, top + 52), scene_kind_for(s),
                    scene_badge_for(s))
         # red number + headline
-        hy = top + 70
+        hy = top + 58
         draw.text((x0, hy), str(s["n"]), font=font(SANS_B, 20), fill=RED)
         nw = text_w(draw, str(s["n"]), font(SANS_B, 20))
         hy2 = draw_wrapped(draw, s["headline"], font(SERIF, 16), x0 + nw + 6,
-                           hy + 1, col_w - nw - 6, INK, leading=18, max_lines=2)
-        sy = max(hy2, hy + 40)
+                           hy + 1, col_w - nw - 6, INK, leading=17, max_lines=2)
+        sy = max(hy2, hy + 38)
         ey = draw_wrapped(draw, s["summary"], font(SANS, 11), x0, sy,
-                          col_w, MUTED, leading=13, max_lines=2)
-        tag_y = top + 128
-        certainty_tag(draw, x0, tag_y, s["certainty"], size=10)
-        draw.text((x0 + 78, tag_y + 2), s["country"].upper(),
+                          col_w, MUTED, leading=12, max_lines=2)
+        # certainty tag goes BELOW the summary, never on top of it; the
+        # country name starts after the tag, not at a fixed offset
+        tag_y = ey + 4
+        tag_w = certainty_tag(draw, x0, tag_y, s["certainty"], size=10)
+        draw.text((x0 + tag_w + 6, tag_y + 2), s["country"].upper(),
                   font=font(SANS_B, 10), fill=hexcol(s["color"]))
-        draw.line([x0, top + 144, x1, top + 144], fill=PAPER_EDGE, width=1)
-    return top + 148
+        draw.line([x0, tag_y + 18, x1, tag_y + 18], fill=PAPER_EDGE, width=1)
+        end = max(end, tag_y + 20)
+    return end
 
 
 def section_numbers(draw, data):
-    y = 380
-    draw.rectangle([MARGIN, y, W - MARGIN, y + 46], fill=(20, 32, 48))
-    f_lab = font(SANS_B, 11)
-    draw.text((MARGIN + 10, y + 5), "THE DAY IN NUMBERS", font=f_lab,
+    y = 358
+    box_h = 70
+    draw.rectangle([MARGIN, y, W - MARGIN, y + box_h], fill=(20, 32, 48))
+    draw.line([MARGIN, y, W - MARGIN, y], fill=(255, 210, 90), width=2)
+    f_lab = font(SANS_B, 12)
+    draw.text((MARGIN + 12, y + 6), "THE DAY IN NUMBERS", font=f_lab,
               fill=(255, 210, 90))
     nums = data["day_in_numbers"]
-    cell = (CW - 20) / len(nums)
+    cell = (CW - 24) / len(nums)
     for i, item in enumerate(nums):
-        cx0 = MARGIN + 10 + i * cell
-        draw.text((cx0, y + 16), item["value"], font=font(SANS_B, 22),
+        cx0 = MARGIN + 12 + i * cell
+        if i:
+            draw.line([cx0 - 6, y + 20, cx0 - 6, y + box_h - 4],
+                      fill=(48, 68, 92), width=1)
+        draw.text((cx0, y + 20), item["value"], font=font(SANS_B, 26),
                   fill=(255, 210, 90))
-        draw_wrapped(draw, item["label"], font(SANS, 9), cx0, y + 40,
-                     cell - 10, (220, 220, 220), leading=10, max_lines=2)
-    return y + 50
+        draw_wrapped(draw, item["label"], font(SANS, 9), cx0, y + 48,
+                     cell - 12, (225, 225, 225), leading=11, max_lines=2)
+    return y + box_h + 4
 
 
-def section_grid(draw, data):
-    y = 434
+def section_grid(img, draw, data):
+    y = 436
     items = [s for s in data["stories"] if s["tier"] == 2]
     cols = 5
     rows = 2
     col_w = (CW - (cols - 1) * 8) // cols
-    row_h = 100
+    row_h = 118
     for idx, s in enumerate(items):
         r = idx // cols
         c = idx % cols
         x0 = MARGIN + c * (col_w + 8)
         x1 = x0 + col_w
-        gy = y + r * (row_h + 8)
-        draw_scene(draw, (x0, gy, x1, gy + 40), scene_kind_for(s),
+        gy = y + r * (row_h + 4)
+        draw_scene(img, (x0, gy, x1, gy + 34), scene_kind_for(s),
                    scene_badge_for(s))
-        hy = gy + 44
+        hy = gy + 38
         draw.text((x0, hy), str(s["n"]), font=font(SANS_B, 13), fill=RED)
         nw = text_w(draw, str(s["n"]), font(SANS_B, 13))
-        draw_wrapped(draw, s["headline"], font(SANS_B, 11), x0 + nw + 4,
-                     hy, col_w - nw - 4, INK, leading=12, max_lines=2)
-        sy = hy + 24
-        draw_wrapped(draw, s["summary"], font(SANS, 9), x0, sy, col_w, MUTED,
-                     leading=10, max_lines=2)
-        certainty_tag(draw, x0, gy + row_h - 14, s["certainty"], size=8)
-    return y + rows * row_h + (rows - 1) * 8 + 4
+        hy2 = draw_wrapped(draw, s["headline"], font(SANS_B, 11), x0 + nw + 4,
+                           hy, col_w - nw - 4, INK, leading=12, max_lines=3)
+        sy = hy2 + 4
+        ey = draw_wrapped(draw, s["summary"], font(SANS, 9), x0, sy, col_w,
+                          MUTED, leading=10, max_lines=3)
+        certainty_tag(draw, x0, ey + 4, s["certainty"], size=8)
+    return y + rows * row_h + (rows - 1) * 4 + 4
 
 
 def brief_line(draw, s, x, y, col_w):
@@ -745,12 +779,12 @@ def brief_line(draw, s, x, y, col_w):
     fx = nx + 22
     draw.text((fx, y), s["country"], font=font(SANS_B, 12),
               fill=hexcol(s["color"]))
-    draw.text((x, y + 12), s["headline"], font=font(SANS, 11), fill=INK)
-    return y + 23
+    draw.text((x, y + 11), s["headline"], font=font(SANS, 11), fill=INK)
+    return y + 21
 
 
 def section_bottom(draw, data):
-    y = 646
+    y = 684
     briefs = [s for s in data["stories"] if s["tier"] == 3]
     bw = 640
     # briefs header
@@ -758,15 +792,15 @@ def section_bottom(draw, data):
     f_leg = font(SANS, 10)
     leg = ("HOW SURE:  CONFIRMED 2+ outlets  •  OFFICIAL on record  •  "
            "REPORTED one wire  •  CLAIM one side")
-    draw.text((MARGIN, y + 16), leg, font=f_leg, fill=MUTED)
-    by = y + 28
+    draw.text((MARGIN, y + 14), leg, font=f_leg, fill=MUTED)
+    by = y + 26
     # two columns of briefs
     col_w = (bw - 12) // 2
     half = (len(briefs) + 1) // 2
     for col in range(2):
         cx = MARGIN + col * (col_w + 12)
         for j, s in enumerate(briefs[col * half:(col + 1) * half]):
-            brief_line(draw, s, cx, by + j * 23, col_w)
+            brief_line(draw, s, cx, by + j * 21, col_w)
     # map section on the right
     mx0 = MARGIN + bw + 12
     mx1 = W - MARGIN
@@ -784,25 +818,26 @@ def section_bottom(draw, data):
                                   map_box[2] - map_box[0] - 8,
                                   map_box[3] - map_box[1] - 8)
             draw_pin(draw, px, py, s["n"])
-    # legend: country first, then place; number red, country coloured
+    # legend: country first, then place; number red, country coloured.
+    # 10px type so the longest entry fits its half-column.
     ly = my + 156
     draw.text((mx0, ly), "Pins are numbered: country first, then the place.",
               font=f_leg, fill=MUTED)
     ly += 13
     pins = [s for s in data["stories"] if s["tier"] in (1, 2)]
-    f_l = font(SANS, 11)
-    f_lb = font(SANS_B, 11)
+    f_l = font(SANS, 10)
+    f_lb = font(SANS_B, 10)
     for j, s in enumerate(pins):
         col = j % 2
         row = j // 2
         lx = mx0 + col * ((mx1 - mx0) // 2)
-        lyj = ly + row * 14
+        lyj = ly + row * 13
         draw.text((lx, lyj), str(s["n"]), font=f_lb, fill=RED)
         nx = lx + text_w(draw, str(s["n"]), f_lb) + 4
         draw.text((nx, lyj), s["country"], font=f_lb, fill=hexcol(s["color"]))
         cw = text_w(draw, s["country"], f_lb)
         draw.text((nx + cw, lyj), ", %s" % s["place"], font=f_l, fill=INK)
-    return y + 28 + 12 * 23 + 4
+    return y + 26 + 12 * 21
 
 
 def section_datecheck(draw, data):
@@ -836,9 +871,9 @@ def render_page(data):
     ends.append(("regions", section_regions(draw, data)))
     ends.append(("markets", section_markets(draw, data)))
     ends.append(("utc", section_utc(draw, data)))
-    ends.append(("features", section_features(draw, data)))
+    ends.append(("features", section_features(img, draw, data)))
     ends.append(("numbers", section_numbers(draw, data)))
-    ends.append(("grid", section_grid(draw, data)))
+    ends.append(("grid", section_grid(img, draw, data)))
     ends.append(("bottom", section_bottom(draw, data)))
     ends.append(("datecheck", section_datecheck(draw, data)))
     return img, ends
@@ -882,6 +917,56 @@ def audit(data, ends):
         if s["tier"] == 3:
             fits = text_w(pdraw, s["headline"], fnt) <= (640 - 12) // 2
             checks.append((fits, "brief %d headline fits one line" % s["n"]))
+    # --- overlap checks: nothing may collide on the page ---
+    # date line: date and right note must not meet
+    date_w = text_w(pdraw, "Thursday 3 December 2026", font(SERIF, 38))
+    note_w = text_w(pdraw, "ALL STORIES FROM 3 DEC 2026 (UTC)",
+                    font(SANS_B, 12))
+    checks.append((date_w + 20 + note_w <= CW,
+                   "date + note fit one line with a gap"))
+    # numbers strip: every value and label must fit inside the 70px box
+    cell = (CW - 24) / len(data["day_in_numbers"])
+    for item in data["day_in_numbers"]:
+        vw = text_w(pdraw, item["value"], font(SANS_B, 26))
+        lines = wrap(pdraw, item["label"], font(SANS, 9), cell - 12)
+        checks.append((vw <= cell - 8,
+                       "numbers value %r fits its cell" % item["value"]))
+        checks.append((len(lines) <= 2,
+                       "numbers label fits two lines (%r)"
+                       % item["label"][:24]))
+    # features: headline and summary fit their two-line caps
+    feat_w = (CW - 20) // 3
+    for s in stories:
+        if s["tier"] == 1:
+            nw = text_w(pdraw, str(s["n"]), font(SANS_B, 20))
+            hl = wrap(pdraw, s["headline"], font(SERIF, 16),
+                      feat_w - nw - 6)
+            sm = wrap(pdraw, s["summary"], font(SANS, 11), feat_w)
+            checks.append((len(hl) <= 2 and len(sm) <= 2,
+                           "feature %d text fits (headline %d, summary %d)"
+                           % (s["n"], len(hl), len(sm))))
+    # grid: headline/summary fit their three-line caps and the tag stays
+    # inside its 118px row (tag is placed below the summary, never over it)
+    col_w = (CW - 4 * 8) // 5
+    for s in stories:
+        if s["tier"] == 2:
+            nw = text_w(pdraw, str(s["n"]), font(SANS_B, 13))
+            hl = wrap(pdraw, s["headline"], font(SANS_B, 11),
+                      col_w - nw - 4)
+            sm = wrap(pdraw, s["summary"], font(SANS, 9), col_w)
+            tag_end = 60 + 12 * len(hl) + 10 * len(sm)
+            checks.append((len(hl) <= 3 and len(sm) <= 3 and tag_end <= 118,
+                           "grid %d text fits row (headline %d, summary %d, "
+                           "tag ends %d)" % (s["n"], len(hl), len(sm), tag_end)))
+    # map legend: every entry must fit its half-column at 10px
+    map_w = W - MARGIN - (MARGIN + 640 + 12)
+    for s in stories:
+        if s["tier"] in (1, 2):
+            w = (text_w(pdraw, str(s["n"]), font(SANS_B, 10)) + 4
+                 + text_w(pdraw, s["country"], font(SANS_B, 10))
+                 + text_w(pdraw, ", " + s["place"], font(SANS, 10)))
+            checks.append((w <= map_w // 2 - 4,
+                           "legend %d fits its column" % s["n"]))
     return checks
 
 

@@ -98,3 +98,49 @@
 
 - Push the history to GitHub via the Git Database API, then
   run the kit check gate, then hand over to the submit job.
+
+## Layout revision (3 Dec 2026, after Rangga reviewed the submitted image)
+
+- Rangga asked for a total revision: the DAY IN NUMBERS strip looked
+  bad, and text collided all over the page. Content is unchanged
+  (36 stories, all facts, MARKETS values, pins, locked format);
+  only layout and drawing changed, all in render.py.
+- What was wrong, found by measuring and by reading crops of the
+  rendered page:
+  - Date line: the 42px date ran 178px into the right-hand note.
+  - Numbers strip: only 46px tall while its labels needed 60px,
+    so the labels spilled out of the dark box and onto the grid.
+  - Feature tags: the certainty tag sat at a fixed height on top
+    of the second summary line, striking through it.
+  - Grid: three headlines and two summaries were silently cut to
+    two lines, and the tag sat on the second summary line.
+  - Scene art escaped its box: Kremlin domes over the numbers
+    strip, hospital windows over grid headlines, the ship hull
+    over a headline, PAUSED running past its scene edge.
+  - Map legend: the longest entry ran 2px into the second column
+    ("Brentford12 Haiti").
+- Fixes:
+  - Scenes are now rendered onto a layer the size of their box
+    and pasted in, so no artwork can escape; the scales scene
+    was redrawn with height-relative coordinates so it stays
+    valid at grid size, and PAUSED is centred in its stamp.
+  - DAY IN NUMBERS rebuilt: 70px navy box with a gold top rule,
+    26px bold gold values, two-line labels inside the box, thin
+    separators between cells.
+  - Date line: 38px date, short right note, clear gap.
+  - Feature and grid tags are placed below the summary they
+    belong to (flowed, never fixed); the country name starts
+    after the tag width. Grid allows three headline/summary
+    lines, rows grown to 118px.
+  - Legend type dropped to 10px so every entry fits its column.
+  - The whole page was rebalanced to the same 1024px height
+    (bottom ends y=962, footer at 968).
+- Verification: render audit 74 passed, 0 failed (including new
+  overlap checks for the date line, numbers strip, feature/grid
+  text, and legend columns); verify.py 0 failures; two renders
+  byte-identical; grader contract test from a read-only copy
+  with both MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR set: exit 0,
+  output mode 0644, sha256 identical.
+- New entry.png sha256
+  `ae496f7cf717cd184f4e06ab16c5550a9c9036a83e9bae3580c09e8f013bc8ae`
+  (239071 bytes, two renders byte-identical).
