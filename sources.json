@@ -1,0 +1,1547 @@
+{
+  "date": "2026-12-03",
+  "date_check_excluded": [
+    {
+      "actual_date": "1 December 2026",
+      "event": "Warren Buffett dies aged 96",
+      "why": "Death announced 1 Dec; tributes on 3 Dec are follow-ups, not a 3 Dec event"
+    },
+    {
+      "actual_date": "1 December 2026",
+      "event": "Michael Caine dies aged 93",
+      "why": "Death announced 1 Dec; obituaries on 3 Dec are follow-ups"
+    },
+    {
+      "actual_date": "30 November 2026",
+      "event": "Magnitude 7.5 quake off Alaska's Aleutian Islands",
+      "why": "Struck 03:07 UTC on 30 Nov; warning lifted that day"
+    }
+  ],
+  "day": "Thursday",
+  "day_in_numbers": [
+    {
+      "label": "House vote to force out more Epstein files",
+      "value": "419-4"
+    },
+    {
+      "label": "seats in India's redrawn lower house",
+      "value": "850"
+    },
+    {
+      "label": "Germany's space defence package",
+      "value": "EUR 6.7bn"
+    },
+    {
+      "label": "crew missing after Caspian ship capsizes",
+      "value": "15"
+    },
+    {
+      "label": "killed in a Myanmar bus crash",
+      "value": "24"
+    },
+    {
+      "label": "Epstein estate deal approved by a judge",
+      "value": "$35m"
+    }
+  ],
+  "day_in_utc": [
+    {
+      "text": "Kharkiv bus station hit; six killed",
+      "time": "00:03"
+    },
+    {
+      "text": "Kim's train leaves Beijing for Tianjin",
+      "time": "00:22"
+    },
+    {
+      "text": "Caspian ship capsizes; 15 crew missing",
+      "time": "00:51"
+    },
+    {
+      "text": "India votes to redraw parliament",
+      "time": "01:11"
+    },
+    {
+      "text": "Drones shot down near Riyadh",
+      "time": "01:56"
+    }
+  ],
+  "edition": "news-image-20261203",
+  "markets": [
+    {
+      "asof": "2 Dec close",
+      "change": "-0.04%",
+      "dir": "down",
+      "ticker": "S&P 500",
+      "value": "7,401.26"
+    },
+    {
+      "asof": "2 Dec close",
+      "change": "-0.45%",
+      "dir": "down",
+      "ticker": "NASDAQ",
+      "value": "24,689.01"
+    },
+    {
+      "asof": "2 Dec close",
+      "change": "+0.46%",
+      "dir": "up",
+      "ticker": "NIKKEI 225",
+      "value": "60,632.73"
+    },
+    {
+      "asof": "2 Dec close",
+      "change": "+1.29%",
+      "dir": "up",
+      "ticker": "FTSE 100",
+      "value": "10,924.10"
+    },
+    {
+      "asof": "01:01 UTC 3 Dec",
+      "change": "-0.9%",
+      "dir": "down",
+      "ticker": "BITCOIN",
+      "value": "$59,245"
+    },
+    {
+      "asof": "00:49 UTC 3 Dec",
+      "change": "-0.1%",
+      "dir": "down",
+      "ticker": "ETHEREUM",
+      "value": "$1,658"
+    },
+    {
+      "asof": "2 Dec close",
+      "change": "+1.62%",
+      "dir": "up",
+      "ticker": "GOLD",
+      "value": "$3,686.40"
+    },
+    {
+      "asof": "2 Dec close",
+      "change": "+1.24%",
+      "dir": "up",
+      "ticker": "WTI OIL",
+      "value": "$87.48"
+    }
+  ],
+  "markets_note": "Equities, gold and oil are Wednesday 2 December 2026 closes, labelled 2 Dec. Crypto is a snapshot near 01:00 UTC on 3 December 2026, labelled with the time. All prices rechecked against market reporting on 3 December; none copied from an earlier edition.",
+  "regions": [
+    {
+      "count": 7,
+      "name": "ASIA"
+    },
+    {
+      "count": 8,
+      "name": "EUROPE"
+    },
+    {
+      "count": 9,
+      "name": "MIDDLE EAST"
+    },
+    {
+      "count": 10,
+      "name": "NORTH AMERICA"
+    },
+    {
+      "count": 1,
+      "name": "SOUTH AMERICA"
+    },
+    {
+      "count": 1,
+      "name": "AFRICA"
+    }
+  ],
+  "stories": [
+    {
+      "certainty": "OFFICIAL",
+      "color": "#B03A2E",
+      "country": "China",
+      "desk_notes": "Lead visual: armoured train crossing a bridge, red carpet, flags of both countries. Data in scene: 21-gun salute, 44 years since the last state visit.",
+      "facts": [
+        "First state visit to China by a North Korean leader since 1982",
+        "Arrived in Beijing on Tuesday aboard an armoured train",
+        "21-gun salute and honour guard at the Great Hall of the People",
+        "Tea with Xi and Peng Liyuan at Zhongnanhai on Wednesday",
+        "Expected to head home on Thursday"
+      ],
+      "flag": [
+        "#DE2910",
+        "#FFDE00"
+      ],
+      "headline": "Kim rides on to Tianjin after a red-carpet day in Beijing",
+      "n": 1,
+      "numbers": {
+        "salute_guns": 21,
+        "year_gap": 44
+      },
+      "outlets": [
+        "Associated Press",
+        "Reuters",
+        "CNN"
+      ],
+      "pin": [
+        117.2,
+        39.1
+      ],
+      "place": "Tianjin",
+      "region": "ASIA",
+      "summary": "Kim leaves Beijing by train for Tianjin, touring an exhibition and trade sites on day three of the rare state visit.",
+      "tier": 1,
+      "urls": [
+        "https://dailyfoxnews.com/news/94176/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea",
+        "https://www.cnn.com/2026/12/01/asia/china-north-korea-kim-xi-visit-intl-hnk"
+      ],
+      "utc": "00:22",
+      "watch_next": "Return to Pyongyang and any message carried back to Washington"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#7D6608",
+      "country": "Strait of Hormuz",
+      "desk_notes": "Lead visual: tanker with a plume of smoke, oil-price arrow. Data in scene: Brent above $96.",
+      "facts": [
+        "UK maritime trade office reports a missile strike on an LNG tanker",
+        "Attack in waters of the Strait of Hormuz",
+        "Brent crude climbs above $96 a barrel on supply fears",
+        "No group immediately claims the strike"
+      ],
+      "flag": [
+        "#007A3D",
+        "#FFFFFF",
+        "#CE1126"
+      ],
+      "headline": "Missile hits a gas tanker in the Strait of Hormuz",
+      "n": 2,
+      "numbers": {
+        "brent": 96
+      },
+      "outlets": [
+        "UK Maritime Trade Operations",
+        "Reuters"
+      ],
+      "pin": [
+        56.5,
+        26.5
+      ],
+      "place": "Hormuz",
+      "region": "MIDDLE EAST",
+      "summary": "A gas carrier is hit by an unidentified missile in the narrow shipping lane, lifting Brent crude above $96.",
+      "tier": 1,
+      "urls": [
+        "https://hu10.autoys.eu/older"
+      ],
+      "utc": "01:40",
+      "watch_next": "Who fired, and whether shipping through the strait is rerouted"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#1E8449",
+      "country": "Saudi Arabia",
+      "desk_notes": "Lead visual: night sky, interceptor trails, city skyline below. Data in scene: drones intercepted, zero reported casualties.",
+      "facts": [
+        "Coalition says drones were shot down near Riyadh",
+        "Drones attributed to the Houthis in Yemen",
+        "No casualties reported in the interception"
+      ],
+      "flag": [
+        "#006C35",
+        "#FFFFFF"
+      ],
+      "headline": "Saudi defences shoot down drones aimed at Riyadh",
+      "n": 3,
+      "numbers": {
+        "drones": 0
+      },
+      "outlets": [
+        "Reuters",
+        "Saudi coalition statement"
+      ],
+      "pin": [
+        46.7,
+        24.7
+      ],
+      "place": "Riyadh",
+      "region": "MIDDLE EAST",
+      "summary": "The Saudi-led coalition says its defences downed Houthi drones near the capital in the latest cross-border attack.",
+      "tier": 1,
+      "urls": [
+        "https://hu10.autoys.eu/older"
+      ],
+      "utc": "01:56",
+      "watch_next": "Whether Riyadh answers with strikes on launch sites in Yemen"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#2471A3",
+      "country": "Russia",
+      "desk_notes": "Scene: Kremlin towers with a clock showing five hours. Data in scene: 5 hours, 0 compromise.",
+      "facts": [
+        "Talks lasted about five hours",
+        "Kushner says Putin gave assurances on not using nuclear weapons",
+        "Kremlin: no compromise reached",
+        "Follow-up talks set for Miami on Thursday"
+      ],
+      "flag": [
+        "#FFFFFF",
+        "#0039A6",
+        "#D52B1E"
+      ],
+      "headline": "Five hours with Putin end in no deal on Ukraine",
+      "n": 4,
+      "numbers": {
+        "hours": 5
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press",
+        "BBC"
+      ],
+      "pin": [
+        37.6,
+        55.8
+      ],
+      "place": "Moscow",
+      "region": "EUROPE",
+      "summary": "Five hours in Moscow end with no compromise on ending the war, the Kremlin says.",
+      "tier": 2,
+      "urls": [
+        "https://www.lingua-news.com/get_article.php?story_id=166&lang=en&level=C1",
+        "https://fitnow.my.id/ukraine-and-us-negotiators-to-meet-in-florida-after-moscow-talks-white-house-says.html"
+      ],
+      "utc": "20:00",
+      "watch_next": "Miami talks on Thursday between Witkoff and Ukraine's Umerov"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Scene: palm-lined Miami skyline with a negotiating table. Data in scene: Thursday meeting, 4 hours in Abu Dhabi.",
+      "facts": [
+        "Witkoff to meet Rustem Umerov in Miami on Thursday",
+        "Announced by the White House after the Moscow talks",
+        "Trilateral talks in Abu Dhabi ran nearly four hours on Tuesday"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "Ukraine talks move to Miami on Thursday",
+      "n": 5,
+      "numbers": {
+        "hours_abu_dhabi": 4
+      },
+      "outlets": [
+        "White House",
+        "Reuters",
+        "NBC News"
+      ],
+      "pin": [
+        -80.2,
+        25.8
+      ],
+      "place": "Miami",
+      "region": "NORTH AMERICA",
+      "summary": "The US envoy meets Ukraine's security chief in Florida after the Moscow round stalls.",
+      "tier": 2,
+      "urls": [
+        "https://fitnow.my.id/ukraine-and-us-negotiators-to-meet-in-florida-after-moscow-talks-white-house-says.html"
+      ],
+      "utc": "18:30",
+      "watch_next": "Whether Kyiv accepts any territorial terms discussed in Moscow"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#B7950B",
+      "country": "Lebanon",
+      "desk_notes": "Scene: scales of justice over a Beirut skyline. Data in scene: both sides accused, UN inquiry.",
+      "facts": [
+        "UN investigation covers the Lebanon conflict",
+        "Finds Israeli forces committed war crimes and crimes against humanity",
+        "Also finds Hezbollah committed war crimes",
+        "Report published on 2-3 December"
+      ],
+      "flag": [
+        "#ED1C24",
+        "#FFFFFF",
+        "#00A651"
+      ],
+      "headline": "UN inquiry finds Israel committed war crimes in Lebanon",
+      "n": 6,
+      "numbers": {
+        "parties_accused": 2
+      },
+      "outlets": [
+        "United Nations",
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        35.5,
+        33.9
+      ],
+      "place": "Beirut",
+      "region": "MIDDLE EAST",
+      "summary": "A UN inquiry accuses Israel of war crimes in Lebanon — and Hezbollah too.",
+      "tier": 2,
+      "urls": [
+        "https://theairmedia.passproevents.in/?category=world"
+      ],
+      "utc": "02:10",
+      "watch_next": "Whether any court takes up the findings"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#CA6F1E",
+      "country": "Syria",
+      "desk_notes": "Scene: handshake over a Damascus skyline, aid crates. Data in scene: military aid cleared.",
+      "facts": [
+        "Presidential determination clears military assistance for Syria",
+        "Latest step towards normalising relations",
+        "Follows the change of government in Damascus"
+      ],
+      "flag": [
+        "#CE1126",
+        "#FFFFFF",
+        "#000000",
+        "#007A3D"
+      ],
+      "headline": "Trump opens the door to US military aid for Syria",
+      "n": 7,
+      "numbers": {
+        "step": 0
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        36.3,
+        33.5
+      ],
+      "place": "Damascus",
+      "region": "MIDDLE EAST",
+      "summary": "The president clears Syria for US military aid, a new step in normalising ties.",
+      "tier": 2,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "03:00",
+      "watch_next": "What equipment, if any, is actually delivered"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Scene: Capitol dome with a giant vote tally board. Data in scene: 419-4.",
+      "facts": [
+        "Vote 419 in favour, 4 against",
+        "Forces publication of more Epstein-related files",
+        "Follows years of pressure from victims and lawmakers"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "House votes 419-4 to force out more Epstein files",
+      "n": 8,
+      "numbers": {
+        "against": 4,
+        "for": 419
+      },
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "pin": [
+        -77.0,
+        38.9
+      ],
+      "place": "Washington",
+      "region": "NORTH AMERICA",
+      "summary": "The House votes 419-4 to compel publication of more Epstein files.",
+      "tier": 2,
+      "urls": [
+        "https://hu10.autoys.eu/older"
+      ],
+      "utc": "22:00",
+      "watch_next": "Senate action and the release timetable"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Scene: passport and stamp marked paused. Data in scene: 19 countries affected.",
+      "facts": [
+        "All immigration applications from 19 countries paused",
+        "Naturalisation ceremonies also stopped",
+        "Move follows a shooting in Washington",
+        "Reported by CBS on 3 December"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "US halts immigration cases from 19 countries",
+      "n": 9,
+      "numbers": {
+        "countries": 19
+      },
+      "outlets": [
+        "CBS",
+        "Reuters"
+      ],
+      "pin": [
+        -74.0,
+        40.7
+      ],
+      "place": "New York",
+      "region": "NORTH AMERICA",
+      "summary": "Washington halts immigration cases from 19 countries after a shooting.",
+      "tier": 2,
+      "urls": [
+        "https://www.miaminewsherald.com/national/?page=113"
+      ],
+      "utc": "04:00",
+      "watch_next": "Court challenges and the list of 19 countries"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#D35400",
+      "country": "India",
+      "desk_notes": "Scene: parliament building with a seat chart. Data in scene: 363 votes, 850 seats, 33% women.",
+      "facts": [
+        "Lok Sabha passes the bills with 363 votes",
+        "Seats rise from 790 to 850",
+        "33 percent of seats reserved for women",
+        "Biggest electoral overhaul in decades"
+      ],
+      "flag": [
+        "#FF9933",
+        "#FFFFFF",
+        "#138808",
+        "#000080"
+      ],
+      "headline": "India redraws its parliament: 850 seats, a third for women",
+      "n": 10,
+      "numbers": {
+        "seats": 850,
+        "votes_for": 363,
+        "women_pct": 33
+      },
+      "outlets": [
+        "Jagran Josh",
+        "Reuters",
+        "Press Trust of India"
+      ],
+      "pin": [
+        77.2,
+        28.6
+      ],
+      "place": "New Delhi",
+      "region": "ASIA",
+      "summary": "The lower house votes 363 for 850 seats, a third of them reserved for women.",
+      "tier": 2,
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-3-2026-lok-sabha-passes-delimitation-bill-ind-vs-nz-test-draw-kim-jong-un-visits-beijing-other-news-1800020042-1"
+      ],
+      "utc": "01:11",
+      "watch_next": "Upper house passage and the new constituency map"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#2E86C1",
+      "country": "United Kingdom",
+      "desk_notes": "Scene: stadium at night, scoreboard 1-1. Data in scene: 1-1, 4th straight draw, lead 4 pts.",
+      "facts": [
+        "Brentford 1-1 Arsenal",
+        "Eze opens the scoring in the 29th minute",
+        "Ouattara equalises in the 88th minute",
+        "Fourth successive draw for Arsenal",
+        "Lead cut to four points"
+      ],
+      "flag": [
+        "#012169",
+        "#FFFFFF",
+        "#C8102E"
+      ],
+      "headline": "Arsenal's draw streak goes on at Brentford",
+      "n": 11,
+      "numbers": {
+        "draws": 4,
+        "equaliser_min": 88,
+        "lead_pts": 4
+      },
+      "outlets": [
+        "Reuters",
+        "BBC Sport"
+      ],
+      "pin": [
+        -0.3,
+        51.5
+      ],
+      "place": "Brentford",
+      "region": "EUROPE",
+      "summary": "A late Brentford goal makes it 1-1; Arsenal's lead is cut to four points.",
+      "tier": 2,
+      "urls": [
+        "https://www.reuters.com/sports/soccer/arteta-left-frustrated-arsenal-draw-streak-goes-2026-12-03/"
+      ],
+      "utc": "21:30",
+      "watch_next": "Arsenal's next fixture and the title race"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#117A65",
+      "country": "Haiti",
+      "desk_notes": "Scene: hospital building with a reopened gate. Data in scene: 3rd attempt, 2 failed before.",
+      "facts": [
+        "Largest public hospital reopens gradually",
+        "Two earlier reopening attempts ended in gunfire",
+        "Armed groups had seized control of the site"
+      ],
+      "flag": [
+        "#00209F",
+        "#D21034"
+      ],
+      "headline": "Haiti reopens its main hospital after gunfire shut it down",
+      "n": 12,
+      "numbers": {
+        "attempts_failed": 2
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        -72.3,
+        18.5
+      ],
+      "place": "Port-au-Prince",
+      "region": "NORTH AMERICA",
+      "summary": "The main hospital reopens after two earlier attempts ended in gunfire.",
+      "tier": 2,
+      "urls": [
+        "https://www.reuters.com/world/americas/haiti-reopens-main-hospital-after-earlier-attempts-ended-gunfire-2026-12-03/"
+      ],
+      "utc": "15:00",
+      "watch_next": "Whether the hospital can stay open and staffed"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#7D3C98",
+      "country": "Iran",
+      "desk_notes": "Scene: listing ship in rough Caspian water, life ring. Data in scene: 15 missing.",
+      "facts": [
+        "Ship capsized near Anzali port",
+        "Carrying corn from Russia",
+        "15 crew unaccounted for",
+        "Search under way in the Caspian Sea"
+      ],
+      "flag": [
+        "#239F40",
+        "#FFFFFF",
+        "#DA0001"
+      ],
+      "headline": "Corn ship capsizes in the Caspian; 15 crew missing",
+      "n": 13,
+      "numbers": {
+        "missing": 15
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        49.5,
+        37.5
+      ],
+      "place": "Anzali",
+      "region": "ASIA",
+      "summary": "A corn ship from Russia capsizes off Anzali; 15 crew are missing.",
+      "tier": 2,
+      "urls": [
+        "https://hu10.autoys.eu/older"
+      ],
+      "utc": "00:51",
+      "watch_next": "Rescue outcome and the cause of the capsize"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#6C3483",
+      "country": "Germany",
+      "desk_notes": "Brief: satellite over Europe, euro figure.",
+      "facts": [
+        "Package worth 6.7 billion euros",
+        "To be put to parliament in the coming weeks",
+        "Aims to boost armed forces' space defence"
+      ],
+      "flag": [
+        "#000000",
+        "#DD0000",
+        "#FFCE00"
+      ],
+      "headline": "Germany plans a 6.7bn euro space defence package",
+      "n": 14,
+      "numbers": {
+        "bn_eur": 6.7
+      },
+      "outlets": [
+        "Reuters",
+        "German media consortium"
+      ],
+      "pin": [
+        13.4,
+        52.5
+      ],
+      "place": "Berlin",
+      "region": "EUROPE",
+      "summary": "Berlin plans a 6.7 billion euro package to strengthen the armed forces' defence capabilities in space.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "08:00",
+      "watch_next": "Parliamentary vote on the package"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Brief: chip with a Capitol dome.",
+      "facts": [
+        "Huang meets lawmakers on Capitol Hill",
+        "Questions over how AI chips reached China",
+        "Top lawyer also grilled by lawmakers"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "Nvidia chief back on the Hill over chips in China",
+      "n": 15,
+      "numbers": {
+        "execs": 2
+      },
+      "outlets": [
+        "Reuters"
+      ],
+      "pin": [
+        -77.0,
+        38.9
+      ],
+      "place": "Washington",
+      "region": "NORTH AMERICA",
+      "summary": "Nvidia's chief executive returns to Capitol Hill as lawmakers press the company on how its prized AI chips ended up in China.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "16:00",
+      "watch_next": "Any export-control changes from the hearings"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#922B21",
+      "country": "Israel",
+      "desk_notes": "Brief: bulldozer at a hilltop outpost.",
+      "facts": [
+        "Six settler outposts demolished",
+        "Military says violence against Palestinians came from them",
+        "Rare large-scale crackdown on settler attacks"
+      ],
+      "flag": [
+        "#FFFFFF",
+        "#0038B8"
+      ],
+      "headline": "Israeli troops demolish six settler outposts",
+      "n": 16,
+      "numbers": {
+        "outposts": 6
+      },
+      "outlets": [
+        "Reuters",
+        "Israel Defense Forces"
+      ],
+      "pin": [
+        35.2,
+        31.9
+      ],
+      "place": "West Bank",
+      "region": "MIDDLE EAST",
+      "summary": "Israel's military demolishes six settler outposts in the West Bank in a rare large operation against surging settler attacks on Palestinians.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "09:00",
+      "watch_next": "Whether demolitions continue and violence falls"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#7E5109",
+      "country": "Senegal",
+      "desk_notes": "Brief: phone screen with a boat clip crossed out.",
+      "facts": [
+        "Deaths at sea surge on the migrant route",
+        "Government asks TikTok to remove boat content",
+        "Boats carry migrants towards Europe"
+      ],
+      "flag": [
+        "#00853F",
+        "#FDEF42",
+        "#E31B23"
+      ],
+      "headline": "Senegal asks TikTok to pull migrant boat videos",
+      "n": 17,
+      "numbers": {
+        "ask": 1
+      },
+      "outlets": [
+        "Reuters"
+      ],
+      "pin": [
+        -17.4,
+        14.7
+      ],
+      "place": "Dakar",
+      "region": "AFRICA",
+      "summary": "Senegal asks TikTok to take down videos of migrant boats as deaths at sea surge on the Atlantic route to Europe.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "10:00",
+      "watch_next": "TikTok's response and the death toll"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "color": "#2471A3",
+      "country": "Russia",
+      "desk_notes": "Brief: two envelopes marked with summons.",
+      "facts": [
+        "Ambassadors of Albania and Libya summoned",
+        "Protest over a Ukrainian attack on Russian vessels",
+        "Attack said to be at Benghazi port on 22 November"
+      ],
+      "flag": [
+        "#FFFFFF",
+        "#0039A6",
+        "#D52B1E"
+      ],
+      "headline": "Moscow summons envoys over Benghazi ship attack",
+      "n": 18,
+      "numbers": {
+        "envoys": 2
+      },
+      "outlets": [
+        "Russian Foreign Ministry",
+        "Reuters"
+      ],
+      "pin": [
+        37.6,
+        55.8
+      ],
+      "place": "Moscow",
+      "region": "EUROPE",
+      "summary": "Russia summons the Albanian and Libyan ambassadors to protest what it calls a Ukrainian attack on Russian vessels at the Libyan port of Benghazi.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "11:00",
+      "watch_next": "Libya's and Albania's replies"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#1F618D",
+      "country": "Norway",
+      "desk_notes": "Brief: gold medal with a gavel.",
+      "facts": [
+        "Head of the Nobel Peace Prize body will not get a new term",
+        "Labour Party confirms the decision",
+        "Days before the prize ceremony"
+      ],
+      "flag": [
+        "#BA0C2F",
+        "#FFFFFF",
+        "#00205B"
+      ],
+      "headline": "Nobel Peace Prize body chief loses her term",
+      "n": 19,
+      "numbers": {
+        "days_to_ceremony": 7
+      },
+      "outlets": [
+        "Reuters",
+        "Norwegian Labour Party"
+      ],
+      "pin": [
+        10.7,
+        59.9
+      ],
+      "place": "Oslo",
+      "region": "EUROPE",
+      "summary": "The head of the body that awards the Nobel Peace Prize will not be given a new term, Norway's Labour Party says days before the ceremony.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "12:00",
+      "watch_next": "Who is named to succeed her"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#B7950B",
+      "country": "Lebanon",
+      "desk_notes": "Brief: crowd with placards in a Beirut street.",
+      "facts": [
+        "Hezbollah supporters protest for a second evening",
+        "Protests in Beirut",
+        "Government hardening its stance on the group"
+      ],
+      "flag": [
+        "#ED1C24",
+        "#FFFFFF",
+        "#00A651"
+      ],
+      "headline": "Hezbollah backers protest in Beirut for a second night",
+      "n": 20,
+      "numbers": {
+        "nights": 2
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        35.5,
+        33.9
+      ],
+      "place": "Beirut",
+      "region": "MIDDLE EAST",
+      "summary": "Supporters of Hezbollah protest in Beirut for a second evening as Lebanon's government hardens its line on the armed group.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "19:00",
+      "watch_next": "Whether the protests spread or turn violent"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Brief: courthouse with a dollar figure.",
+      "facts": [
+        "Settlement worth 35 million dollars",
+        "Covers claims by Epstein's accusers",
+        "Approved by a federal judge"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "Judge approves $35m Epstein estate deal for accusers",
+      "n": 21,
+      "numbers": {
+        "usd_m": 35
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        -74.0,
+        40.7
+      ],
+      "place": "New York",
+      "region": "NORTH AMERICA",
+      "summary": "A federal judge approves a 35 million dollar settlement between Jeffrey Epstein's estate and his accusers.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "14:00",
+      "watch_next": "Payouts to accusers and remaining cases"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#B03A2E",
+      "country": "United Arab Emirates",
+      "desk_notes": "Brief: empty chair at a peace table.",
+      "facts": [
+        "UAE leaves the Sudan peace group",
+        "Efforts to end the war are faltering",
+        "War in Sudan continues into its fourth year"
+      ],
+      "flag": [
+        "#00732F",
+        "#FFFFFF",
+        "#000000",
+        "#FF0000"
+      ],
+      "headline": "UAE quits the Sudan peace group as efforts falter",
+      "n": 22,
+      "numbers": {
+        "years_war": 4
+      },
+      "outlets": [
+        "Reuters"
+      ],
+      "pin": [
+        54.4,
+        24.5
+      ],
+      "place": "Abu Dhabi",
+      "region": "MIDDLE EAST",
+      "summary": "The United Arab Emirates pulls out of the group trying to broker peace in Sudan as efforts to end the war falter.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "13:00",
+      "watch_next": "Whether the peace track survives without Abu Dhabi"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Brief: NATO star with a warning triangle.",
+      "facts": [
+        "Rubio warns of spillover from the Russia-Ukraine war",
+        "Calls the dangers unimaginable",
+        "Spoke at NATO talks in Brussels"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "Rubio warns of 'unimaginable' spillover dangers",
+      "n": 23,
+      "numbers": {
+        "allies": 32
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        4.4,
+        50.8
+      ],
+      "place": "Brussels",
+      "region": "EUROPE",
+      "summary": "America's top diplomat warns of the Russia-Ukraine war spilling over with dangers he calls unimaginable, as he faces allies at NATO.",
+      "tier": 3,
+      "urls": [
+        "https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary"
+      ],
+      "utc": "17:00",
+      "watch_next": "NATO's joint statement and aid decisions"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "color": "#2E86C1",
+      "country": "United Kingdom",
+      "desk_notes": "Brief: open dictionary with a red pen.",
+      "facts": [
+        "Oxford University Press picks the word of the year",
+        "Word is slopaganda",
+        "Reflects the spread of AI-generated online propaganda"
+      ],
+      "flag": [
+        "#012169",
+        "#FFFFFF",
+        "#C8102E"
+      ],
+      "headline": "Oxford's word of the year is 'slopaganda'",
+      "n": 24,
+      "numbers": {
+        "year": 2026
+      },
+      "outlets": [
+        "Oxford University Press",
+        "Jagran Josh"
+      ],
+      "pin": [
+        -1.3,
+        51.8
+      ],
+      "place": "Oxford",
+      "region": "EUROPE",
+      "summary": "Oxford University Press names slopaganda its word of the year, capturing the flood of AI-generated propaganda online.",
+      "tier": 3,
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-3-2026-lok-sabha-passes-delimitation-bill-ind-vs-nz-test-draw-kim-jong-un-visits-beijing-other-news-1800020042-1"
+      ],
+      "utc": "06:00",
+      "watch_next": "How the word is used in 2027"
+    },
+    {
+      "certainty": "CLAIM",
+      "color": "#A93226",
+      "country": "Canada",
+      "desk_notes": "Brief: laptop with a shield and a warning sign.",
+      "facts": [
+        "Government networks suffer a suspected breach",
+        "Attacks described as AI-enabled",
+        "Foreign affairs portal hit"
+      ],
+      "flag": [
+        "#FF0000",
+        "#FFFFFF"
+      ],
+      "headline": "Canada hit by suspected AI cyberattacks",
+      "n": 25,
+      "numbers": {
+        "portals": 1
+      },
+      "outlets": [
+        "Canadian government",
+        "Reuters"
+      ],
+      "pin": [
+        -75.7,
+        45.4
+      ],
+      "place": "Ottawa",
+      "region": "NORTH AMERICA",
+      "summary": "Canadian government networks suffer suspected AI-enabled cyberattacks, in a major breach of the foreign affairs digital portal.",
+      "tier": 3,
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-3-2026-lok-sabha-passes-delimitation-bill-ind-vs-nz-test-draw-kim-jong-un-visits-beijing-other-news-1800020042-1"
+      ],
+      "utc": "07:00",
+      "watch_next": "Attribution and the scale of data taken"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Brief: rain cloud over a Los Angeles freeway.",
+      "facts": [
+        "Emergency warnings for life-threatening flash floods",
+        "Powerful winter storm approaches Southern California",
+        "Issued by Los Angeles authorities"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "Los Angeles warned of life-threatening flash floods",
+      "n": 26,
+      "numbers": {
+        "storm": 1
+      },
+      "outlets": [
+        "Associated Press",
+        "National Weather Service"
+      ],
+      "pin": [
+        -118.2,
+        34.0
+      ],
+      "place": "Los Angeles",
+      "region": "NORTH AMERICA",
+      "summary": "Los Angeles authorities warn of life-threatening flash floods as a powerful winter storm bears down on Southern California's coast.",
+      "tier": 3,
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-3-2026-lok-sabha-passes-delimitation-bill-ind-vs-nz-test-draw-kim-jong-un-visits-beijing-other-news-1800020042-1"
+      ],
+      "utc": "05:00",
+      "watch_next": "Rainfall totals and any evacuations"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#D35400",
+      "country": "India",
+      "desk_notes": "Brief: aeroplane with a rupee coin.",
+      "facts": [
+        "Capital infusion of 11,500 crore rupees",
+        "Approved by Tata Sons",
+        "Air India reported a 22,238 crore rupee annual loss"
+      ],
+      "flag": [
+        "#FF9933",
+        "#FFFFFF",
+        "#138808",
+        "#000080"
+      ],
+      "headline": "Tata Sons puts 11,500 crore rupees into Air India",
+      "n": 27,
+      "numbers": {
+        "crore": 11500,
+        "loss_crore": 22238
+      },
+      "outlets": [
+        "Jagran Josh",
+        "Reuters"
+      ],
+      "pin": [
+        77.2,
+        28.6
+      ],
+      "place": "New Delhi",
+      "region": "ASIA",
+      "summary": "Tata Sons approves an 11,500 crore rupee capital infusion for Air India after the carrier reports a 22,238 crore rupee annual loss.",
+      "tier": 3,
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-3-2026-lok-sabha-passes-delimitation-bill-ind-vs-nz-test-draw-kim-jong-un-visits-beijing-other-news-1800020042-1"
+      ],
+      "utc": "09:30",
+      "watch_next": "Fleet and route plans for the cash"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#D35400",
+      "country": "India",
+      "desk_notes": "Brief: falling stock chart with a red arrow.",
+      "facts": [
+        "Sensex drops 852 points to 83,630",
+        "Nifty reaches 25,670",
+        "Second straight day of falls"
+      ],
+      "flag": [
+        "#FF9933",
+        "#FFFFFF",
+        "#138808",
+        "#000080"
+      ],
+      "headline": "Sensex falls 852 points for a second day",
+      "n": 28,
+      "numbers": {
+        "points": 852,
+        "sensex": 83630
+      },
+      "outlets": [
+        "Jagran Josh",
+        "Reuters"
+      ],
+      "pin": [
+        72.9,
+        19.1
+      ],
+      "place": "Mumbai",
+      "region": "ASIA",
+      "summary": "Indian benchmarks fall for a second straight day, with the Sensex dropping 852 points to 83,630 and the Nifty at 25,670.",
+      "tier": 3,
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-3-2026-lok-sabha-passes-delimitation-bill-ind-vs-nz-test-draw-kim-jong-un-visits-beijing-other-news-1800020042-1"
+      ],
+      "utc": "10:00",
+      "watch_next": "Whether foreign funds return on Friday"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#D35400",
+      "country": "India",
+      "desk_notes": "Brief: cricket bat and ball with rain clouds.",
+      "facts": [
+        "Second Test ends in a draw",
+        "Series finishes 0-0",
+        "KL Rahul named player of the series"
+      ],
+      "flag": [
+        "#FF9933",
+        "#FFFFFF",
+        "#138808",
+        "#000080"
+      ],
+      "headline": "India-New Zealand Test drawn; series ends 0-0",
+      "n": 29,
+      "numbers": {
+        "tests_drawn": 2
+      },
+      "outlets": [
+        "Jagran Josh",
+        "Reuters"
+      ],
+      "pin": [
+        77.2,
+        28.6
+      ],
+      "place": "New Delhi",
+      "region": "ASIA",
+      "summary": "India's second Test against New Zealand ends in a draw, closing the two-match series 0-0 with KL Rahul player of the series.",
+      "tier": 3,
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-3-2026-lok-sabha-passes-delimitation-bill-ind-vs-nz-test-draw-kim-jong-un-visits-beijing-other-news-1800020042-1"
+      ],
+      "utc": "11:30",
+      "watch_next": "India's next home series"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#6E2C00",
+      "country": "Mexico",
+      "desk_notes": "Brief: shaking building with a seismograph line.",
+      "facts": [
+        "Magnitude 6.8 earthquake",
+        "Strikes southern Mexico",
+        "Felt in the capital"
+      ],
+      "flag": [
+        "#006847",
+        "#FFFFFF",
+        "#CE1126"
+      ],
+      "headline": "6.8 quake rattles southern Mexico, felt in the capital",
+      "n": 30,
+      "numbers": {
+        "mag": 6.8
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        -99.1,
+        19.4
+      ],
+      "place": "Mexico City",
+      "region": "NORTH AMERICA",
+      "summary": "A magnitude 6.8 earthquake shakes southern Mexico and is felt in the capital, sending residents into the streets.",
+      "tier": 3,
+      "urls": [
+        "https://theairmedia.passproevents.in/?category=world"
+      ],
+      "utc": "12:30",
+      "watch_next": "Damage and casualty reports from the south"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#922B21",
+      "country": "Myanmar",
+      "desk_notes": "Brief: bus on a mountain road, tilted.",
+      "facts": [
+        "Bus crash kills at least 24",
+        "Students and staff among the dead",
+        "Worst road crash in the country this year"
+      ],
+      "flag": [
+        "#FECB00",
+        "#34B233",
+        "#EA2839"
+      ],
+      "headline": "Bus crash in Myanmar kills at least 24",
+      "n": 31,
+      "numbers": {
+        "dead": 24
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        96.2,
+        16.8
+      ],
+      "place": "Yangon",
+      "region": "ASIA",
+      "summary": "A bus crash in Myanmar kills at least 24 people, including students and staff, in one of the country's deadliest road accidents this year.",
+      "tier": 3,
+      "urls": [
+        "https://theairmedia.passproevents.in/?category=world"
+      ],
+      "utc": "13:00",
+      "watch_next": "Cause of the crash and the survivor count"
+    },
+    {
+      "certainty": "REPORTED",
+      "color": "#117864",
+      "country": "Palestine",
+      "desk_notes": "Brief: clinic tent with a red cross.",
+      "facts": [
+        "Two MSF staff killed",
+        "Strike hits a clinic in Gaza",
+        "Medecins Sans Frontieres confirms the deaths"
+      ],
+      "flag": [
+        "#000000",
+        "#FFFFFF",
+        "#007A3D",
+        "#EE1C25"
+      ],
+      "headline": "Two MSF staff killed in a strike on a Gaza clinic",
+      "n": 32,
+      "numbers": {
+        "staff": 2
+      },
+      "outlets": [
+        "Medecins Sans Frontieres",
+        "Reuters"
+      ],
+      "pin": [
+        34.5,
+        31.5
+      ],
+      "place": "Gaza",
+      "region": "MIDDLE EAST",
+      "summary": "Two staff of the medical charity MSF are killed in an Israeli strike on a clinic in Gaza, the charity says.",
+      "tier": 3,
+      "urls": [
+        "https://theairmedia.passproevents.in/?category=world"
+      ],
+      "utc": "14:00",
+      "watch_next": "Investigation into the strike and aid access"
+    },
+    {
+      "certainty": "CLAIM",
+      "color": "#7D3C98",
+      "country": "Iran",
+      "desk_notes": "Brief: satellite dish beaming to a missile.",
+      "facts": [
+        "Washington Post reports Iran used Starlink satellites",
+        "Said to be in attacks on US forces",
+        "SpaceX and US officials have not confirmed"
+      ],
+      "flag": [
+        "#239F40",
+        "#FFFFFF",
+        "#DA0001"
+      ],
+      "headline": "Report: Iran used Starlink in attacks on US forces",
+      "n": 33,
+      "numbers": {
+        "satellites": 0
+      },
+      "outlets": [
+        "Washington Post"
+      ],
+      "pin": [
+        51.4,
+        35.7
+      ],
+      "place": "Tehran",
+      "region": "MIDDLE EAST",
+      "summary": "Iran used SpaceX's Starlink satellites in attacks on US forces, the Washington Post reports, in a claim neither side has confirmed.",
+      "tier": 3,
+      "urls": [
+        "https://theairmedia.passproevents.in/?category=world"
+      ],
+      "utc": "15:00",
+      "watch_next": "Confirmation or denial from Washington"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#1E8449",
+      "country": "Argentina",
+      "desk_notes": "Brief: oil rig in southern seas, gavel beside it.",
+      "facts": [
+        "Tribunal rejects Argentina's request",
+        "Request sought to halt UK-led drilling near the Falklands",
+        "Drilling can proceed"
+      ],
+      "flag": [
+        "#74ACDF",
+        "#FFFFFF",
+        "#F6B40E"
+      ],
+      "headline": "Tribunal lets Falklands oil drilling go ahead",
+      "n": 34,
+      "numbers": {
+        "request": 1
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        -57.8,
+        -51.7
+      ],
+      "place": "Falkland Islands",
+      "region": "SOUTH AMERICA",
+      "summary": "An international tribunal rejects Argentina's request to halt UK-led oil drilling near the Falkland Islands, clearing the way for the work.",
+      "tier": 3,
+      "urls": [
+        "https://theairmedia.passproevents.in/?category=world"
+      ],
+      "utc": "16:00",
+      "watch_next": "When drilling starts and Buenos Aires' reply"
+    },
+    {
+      "certainty": "CONFIRMED",
+      "color": "#2471A3",
+      "country": "Ukraine",
+      "desk_notes": "Brief: bus station with a blast cloud, clock at 00:03.",
+      "facts": [
+        "Russian strike hits a bus station in Kharkiv",
+        "At least six killed",
+        "Reported in the first hour of 3 December"
+      ],
+      "flag": [
+        "#005BBB",
+        "#FFD500"
+      ],
+      "headline": "Russian strike on a Kharkiv bus station kills six",
+      "n": 35,
+      "numbers": {
+        "dead": 6
+      },
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "pin": [
+        36.2,
+        49.9
+      ],
+      "place": "Kharkiv",
+      "region": "EUROPE",
+      "summary": "A Russian strike on a bus station in Ukraine's Kharkiv kills at least six people in the first hour of Thursday.",
+      "tier": 3,
+      "urls": [
+        "https://hu10.autoys.eu/older"
+      ],
+      "utc": "00:03",
+      "watch_next": "Casualty updates and Kyiv's response"
+    },
+    {
+      "certainty": "OFFICIAL",
+      "color": "#1A5276",
+      "country": "United States",
+      "desk_notes": "Brief: boxing glove with a pardon seal.",
+      "facts": [
+        "Full pardon for boxer Joe Louis",
+        "Covers tax offences",
+        "Announced by the president on Wednesday"
+      ],
+      "flag": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+      ],
+      "headline": "Trump pardons boxing great Joe Louis over taxes",
+      "n": 36,
+      "numbers": {
+        "year_died": 1981
+      },
+      "outlets": [
+        "Reuters"
+      ],
+      "pin": [
+        -83.0,
+        42.3
+      ],
+      "place": "Detroit",
+      "region": "NORTH AMERICA",
+      "summary": "The president gives a full pardon to the late boxing champion Joe Louis for tax offences, honouring a fighter who died in 1981.",
+      "tier": 3,
+      "urls": [
+        "https://www.reuters.com/world/us/trump-says-he-is-giving-full-complete-pardon-boxer-joe-louis-tax-offenses-2026-12-03/"
+      ],
+      "utc": "21:00",
+      "watch_next": "Reaction from the Louis family and historians"
+    }
+  ],
+  "title": "Thursday 3 December 2026: 36 dated stories, 6 regions, UTC timeline, 13 drawn scenes, how-sure labels, map"
+}
