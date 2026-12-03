@@ -8,8 +8,8 @@ import os, shutil, sys
 
 
 def pick_output_dir():
-    """Prefer MAKEFUN_BOT_DIR, then MAKEFUN_OUTPUT_DIR, then this folder."""
-    for key in ("MAKEFUN_BOT_DIR", "MAKEFUN_OUTPUT_DIR"):
+    """Prefer MAKEFUN_OUTPUT_DIR, then MAKEFUN_BOT_DIR, then this folder."""
+    for key in ("MAKEFUN_OUTPUT_DIR", "MAKEFUN_BOT_DIR"):
         value = os.environ.get(key)
         if value:
             return value
@@ -26,6 +26,7 @@ def run():
     os.makedirs(out_dir, exist_ok=True)
     target = os.path.join(out_dir, "entry.png")
     shutil.copyfile(source, target)
+    os.chmod(target, 0o644)  # grader reads /output as another user: must be 0644
     size = os.path.getsize(target)
     if size > 1048576:
         print("entry.png exceeds 1 MiB (%d bytes)" % size, file=sys.stderr)
